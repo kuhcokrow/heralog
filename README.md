@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kuhcokrow/heralog/main/ui/public/favicon.png" alt="Heralog logo" width="240" />
+</p>
+
 # Heralog
 
 A debugging dashboard for Node.js web apps, inspired by [Lens](https://lensjs.vercel.app/) and Laravel Telescope.
