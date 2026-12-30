@@ -23,14 +23,14 @@ describe('dashboard API', () => {
     h.record('log', { level: 'INFO', message: 'hello' }, 'r1')
     h.record('query', { sql: 'SELECT 1', bindings: [], durationMs: 1 }, 'r1')
 
-    const all: Entry[] = await (await fetch(`${base}/api/entries`)).json()
+    const all = (await (await fetch(`${base}/api/entries`)).json()) as Entry[]
     expect(all.map((e) => e.type)).toEqual(['query', 'log'])
     expect(typeof all[0].createdAt).toBe('string')
 
-    const logs: Entry[] = await (await fetch(`${base}/api/entries?type=log&requestId=r1`)).json()
+    const logs = (await (await fetch(`${base}/api/entries?type=log&requestId=r1`)).json()) as Entry[]
     expect(logs).toHaveLength(1)
 
-    const one: Entry = await (await fetch(`${base}/api/entries/${logs[0].id}`)).json()
+    const one = (await (await fetch(`${base}/api/entries/${logs[0].id}`)).json()) as Entry
     expect(one.content).toEqual({ level: 'INFO', message: 'hello' })
 
     expect((await fetch(`${base}/api/entries/missing`)).status).toBe(404)
