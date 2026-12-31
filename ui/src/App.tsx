@@ -48,7 +48,10 @@ function Dashboard({ auth, onLogout }: { auth: AuthStatus; onLogout: () => void 
   return (
     <div className="layout">
       <aside>
-        <h1>Heralog</h1>
+        <h1>
+          <img src="./favicon.png" alt="" />
+          Heralog
+        </h1>
         <nav>
           {sections.map((s) => (
             <a key={s.path} href={`#/${s.path}`} className={!isSettings && s === section ? 'active' : ''}>
