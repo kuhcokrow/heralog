@@ -164,6 +164,7 @@ button.primary {
 }
 
 .auth-card {
+  position: relative;
   width: 100%;
   max-width: 360px;
   display: flex;
@@ -172,9 +173,34 @@ button.primary {
   margin: 0;
 }
 
+.auth-background {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.auth-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.auth-brand img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(125 211 252 / 45%), transparent);
+}
+
 .auth-card h1 {
   margin: 0;
-  font-size: 22px;
+  font-size: 26px;
+}
+
+.auth-card .hint {
+  text-align: center;
 }
 
 .auth-card label {

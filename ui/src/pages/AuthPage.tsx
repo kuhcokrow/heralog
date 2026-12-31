@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { login, register, type AuthStatus } from '../api'
+import { AuthBackground } from './AuthBackground'
 
 const minPassword = 8
 
@@ -70,8 +71,12 @@ export function AuthPage({ mode, onDone }: { mode: 'setup' | 'login'; onDone: (s
 
   return (
     <div className="auth">
+      <AuthBackground />
       <form className="card auth-card" onSubmit={submit}>
-        <h1>Heralog</h1>
+        <div className="auth-brand">
+          <img src="./logo.webp" alt="" />
+          <h1>Heralog</h1>
+        </div>
         <p className="hint">
           {isSetup ? 'Create the dashboard account. Only one account can exist.' : 'Log in to open the dashboard.'}
         </p>
