@@ -1,6 +1,6 @@
 {
   "name": "heralog",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "A debugging dashboard for Node.js web apps: requests, queries, logs, exceptions, and cache",
   "license": "MIT",
   "type": "module",
@@ -15,10 +15,18 @@
   "types": "./dist/index.d.ts",
   "typesVersions": {
     "*": {
-      "express": ["./dist/express.d.ts"],
-      "pg": ["./dist/pg.d.ts"],
-      "prisma": ["./dist/prisma.d.ts"],
-      "postgres": ["./dist/postgres.d.ts"]
+      "express": [
+        "./dist/express.d.ts"
+      ],
+      "pg": [
+        "./dist/pg.d.ts"
+      ],
+      "prisma": [
+        "./dist/prisma.d.ts"
+      ],
+      "postgres": [
+        "./dist/postgres.d.ts"
+      ]
     }
   },
   "exports": {
